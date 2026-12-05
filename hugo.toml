@@ -1,5 +1,5 @@
 baseURL = "https://hezicheng-student.github.io/"
-languageCode = "zh-cn"
+locale = "zh-cn"
 defaultContentLanguage = "zh-cn"
 title = "HeZicheng 的嵌入式笔记"
 theme = "PaperMod"
