@@ -17,9 +17,22 @@ ShowToc = true
 TocOpen = false
 ShowWordCount = true
 
-[params.homeInfoParams]
-Title = "HeZicheng 的嵌入式学习笔记"
-Content = "STM32 · 嵌入式 · 学习记录与求职作品集"
+[params.profileMode]
+enabled = true
+title = "HeZicheng"
+subtitle = "嵌入式学习者 · STM32 · 记录与分享"
+imageUrl = "/img/avatar.png"
+imageTitle = "HeZicheng"
+imageWidth = 140
+imageHeight = 140
+
+[[params.profileMode.buttons]]
+name = "阅读文章"
+url = "/posts/"
+
+[[params.profileMode.buttons]]
+name = "GitHub"
+url = "https://github.com/HeZicheng-student"
 
 [[params.socialIcons]]
 name = "github"

@@ -4,6 +4,9 @@ date: 2026-12-05
 tags: ["随笔"]
 categories: ["随笔"]
 draft: false
+cover:
+  image: "/img/hello-cover.jpg"
+  alt: "博客封面"
 ---
 
 这是这个博客的第一篇文章。

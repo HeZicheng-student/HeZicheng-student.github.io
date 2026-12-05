@@ -4,6 +4,9 @@ date: 2026-12-05
 tags: ["STM32", "GPIO"]
 categories: ["STM32"]
 draft: false
+cover:
+  image: "/img/led-cover.jpg"
+  alt: "STM32 点亮 LED"
 ---
 
 嵌入式入门第一课，几乎都是点亮一个 LED。这篇记录 STM32F103 上 GPIO 点灯的最小流程。
