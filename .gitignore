@@ -1,0 +1,6 @@
+public/
+resources/
+.hugo_build.lock
+papermod.zip
+papermod.zip.aria2
+_tmp_extract_*/
