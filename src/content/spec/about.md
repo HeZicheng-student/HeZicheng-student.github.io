@@ -1,26 +1,15 @@
-# About Shirone
+# 关于我
 
-Welcome to the demo site of **Shirone** (白音) — an expressive, anime-inspired blog theme built on the **Material 3 Expressive (M3E)** design system.
+你好，我是 **HeZicheng**，一名智能建造专业在读学生，平时喜欢折腾嵌入式开发。
 
-::github{repo="LyraVoid/Shirone"}
+这个博客用来记录我的学习笔记和踩坑记录，主要方向包括：
 
-## ✦ Design & Philosophy
+- **STM32 嵌入式开发**：寄存器、标准库、外设调试
+- **机械设计**：课程学习与实践
+- **编程工具**：C、Python、MATLAB 等
 
-Shirone aims to combine the warmth of expressive anime aesthetics with the rigor of modern web engineering:
+写博客的初衷很简单：把学到的东西整理下来，也希望能帮到遇到同样问题的人。
 
-- **Dynamic Chromatic Spell**: Full dynamic HCT palette generation responding seamlessly to light/dark modes and user preferences with zero layout shifts.
-- **Seamless Shell Navigation**: Persistent application shell driven by Swup for continuous music playback, smooth page transitions, and preserved state.
-- **Rich Story Grimoire**: Markdown and MDX authoring with KaTeX math, Mermaid diagrams, interactive admonitions, expressive code blocks, and adaptive image galleries.
-- **Zero Extra Burden**: Optional integrations (comments, analytics, music widgets) load dynamically on demand — zero DOM footprint and zero bundle overhead when disabled.
+## 联系我
 
-## ✦ Tech Stack
-
-- **Framework**: [Astro 7](https://astro.build/) & [Svelte 5](https://svelte.dev/) (Runes-driven islands)
-- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/) & [Stylus](https://stylus-lang.com/)
-- **Design Standard**: [Material 3 Expressive](https://m3.material.io/)
-- **Typography**: Outfit & Yozai (悠哉圆体) with automated build-time subsetting
-- **Search Engine**: [Pagefind](https://pagefind.app/) offline full-text search
-
-## ✦ Credits
-
-- **Font**: [Yozai Font (悠哉字体)](https://github.com/lxgw/yozai-font) by [lxgw](https://github.com/lxgw)
+- GitHub：<https://github.com/HeZicheng-student>
