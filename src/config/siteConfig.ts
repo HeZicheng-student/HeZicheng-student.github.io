@@ -10,7 +10,7 @@ import { withUserConfig } from "../utils/config-overlay.ts";
  * 类型见 src/types/config.ts。
  */
 export const siteConfig: SiteConfig = withUserConfig("site", {
-	site: "https://hezicheng-student.github.io/",
+	site: "https://hezicheng-student-github-io.pages.dev/",
 	base: "/",
 	title: "HeZicheng 的嵌入式笔记",
 	subtitle: "嵌入式学习者 · STM32 · 记录与分享",
